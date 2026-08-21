@@ -1,36 +1,26 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+Ok gang i was having some problem while using navigation in next so made this repo while learning myself...
 
-## Getting Started
+After some deep diving i found out that next has two methods of using router feature:
 
-First, run the development server:
+The next/router (U are low-key cooked if you use this), it is for older next application 
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+The next/navigation (ts is the current one that we will use)
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+The concpet goes something like if you have Pages format of next app then use next/router and if app type app then go for next/navigation. (latest version of next are app type).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## What's with the god damn naming convention man!!
+Wait lemme figure it out then will explain you guys 
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Ok so it's routing system is a bit weird but lemme explain 
+=> SO the first thing is in which ever folder you importing useRouter from 'next/navigate' u have to write 'use client' at the top (i seriously dk y ??)
 
-## Learn More
+Go to main page.tsx read that 
 
-To learn more about Next.js, take a look at the following resources:
+The speical thing about this navigation is that it uses folders name to navgate within the files 
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+We don't have to import the files like './dashboard/page.tsx'
+but we do have to add export default to the function in './dashboard/page.tsx'
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+and also the main function name inside the './dashboard/page.tsx'
+can be anything it doesn't matter 
+As i told u it works on folder sturcture names
